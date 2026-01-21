@@ -1,6 +1,6 @@
 # 🧩 Spring Boot Demo
 
-Java Spring Boot Backend + Cloud Deployment
+Java Spring Boot Backend, Security, Docker + Cloud Deployment
 
 ---
 
