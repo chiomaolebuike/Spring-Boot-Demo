@@ -15,11 +15,11 @@ public class SpringJdbcExApplication {
 		ApplicationContext context = SpringApplication.run(SpringJdbcExApplication.class, args);
 
 		Student s = context.getBean(Student.class);
-		s.setStudentID(101);
+		s.setStudentID(104);
 		s.setName("Chioma");
 		s.setMarks(78);
 
-		StudentService service = context.getBean(StudentService.class, args);
+		StudentService service = context.getBean(StudentService.class);
 
 		service.addStudent(s);
 

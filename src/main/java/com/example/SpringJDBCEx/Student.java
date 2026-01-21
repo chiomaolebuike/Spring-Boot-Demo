@@ -4,7 +4,7 @@ import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
 
 @Component
-@Scope("protoype")
+@Scope("prototype")
 public class Student {
     private int student_id;
     private String name;
